@@ -1,1 +1,3 @@
-Welcome to the tech-journal wiki!
+# Nick's Tech Journal
+## Course Journals
+* [[SYS255-S20]] 
