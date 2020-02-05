@@ -8,10 +8,10 @@ Edit ens192
 
 Set IPv4 to Manual
 
-Enter on /<Show>
+Enter on Show - to show the current network configuration
 
 Enter the IP, Gateway, domain, etc.
 
-SPACE on Automatically Connect so it has the x
+SPACE on Automatically Connect so is marked with the X
 
 Happy Surfing!
