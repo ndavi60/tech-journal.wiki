@@ -8,7 +8,7 @@ Edit ens192
 
 Set IPv4 to Manual
 
-Enter on <Show>
+Enter on /<Show>
 
 Enter the IP, Gateway, domain, etc.
 
