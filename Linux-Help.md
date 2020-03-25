@@ -12,3 +12,8 @@
 
 ### Giving Sudo Permissions in RHEL systems Ie. CentOS, Fedora
 `sudo usermod -aG wheel ` username
+
+### Editing a File
+`vi` filename to launch a file in VI Editor
+
+`:wq` to write the current file and quit
