@@ -1,14 +1,14 @@
 ### Editing Network Configuration
--`nmtui`
+`nmtui`
 
 ### Creating a new user
--`sudo adduser` username
+`sudo adduser` username
 
 ### Setting Password
--`sudo passwd` username
+`sudo passwd` username
 
 ### Giving Sudo Permissions in Debian, Ie. Ubuntu, Linux Mint, ElementryOS
--`sudo usermod -aG sudo ` username
+`sudo usermod -aG sudo ` username
 
 ### Giving Sudo Permissions in RHEL systems Ie. CentOS, Fedora
--`sudo usermod -aG wheel ` username
+`sudo usermod -aG wheel ` username
